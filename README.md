@@ -1,4 +1,4 @@
-# JXE Glory
+# STORMY FX
 
 Free Fire BR rank glory automation panel built with Python and aiohttp.
 
